@@ -1,13 +1,15 @@
-# 박진우 | AI Developer
+# 박진우
 
-부동산 임장 앱 **싸방팔방**에서 AI 파트를 맡고 있습니다. 현장에서 찍은 사진과 녹음을 받아 얼굴과 번호판을 가리고, 체크리스트와 리포트로 정리하는 기능을 만듭니다. 6명이 한 팀으로 정식 출시를 준비하고 있습니다.
+- 🤖 AI Developer
+- 🎓 Management Information Systems (Dongguk University)
+- 📂 [Portfolio](https://parkjinwoo-portfolio.vercel.app)
+- 📫 [suhoo1018@naver.com](mailto:suhoo1018@naver.com)
 
-경영정보학을 전공했고, SSAFY에서는 AI 개발과 함께 기획·PM도 맡았습니다. 모델은 직접 비교해 보고 고릅니다. 집현전을 만들 때는 음성 인식 모델 6종을 같은 강의 녹음으로 시험했습니다.
+## Main Tools
 
-<p>
-  <a href="https://parkjinwoo-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:suhoo1018@naver.com"><img src="https://img.shields.io/badge/Email-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email" /></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,django,postgres,redis,mysql,js,git,gitlab&theme=dark" /><img src="https://skillicons.dev/icons?i=py,fastapi,django,postgres,redis,mysql,js,git,gitlab&theme=light" alt="Python, FastAPI, Django, PostgreSQL, Redis, MySQL, JavaScript, Git, GitLab" /></picture>
+
+<img src="https://img.shields.io/badge/LLM-6E56CF?style=flat-square" alt="LLM" /> <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/VLM-6E56CF?style=flat-square" alt="VLM" /> <img src="https://img.shields.io/badge/STT-6E56CF?style=flat-square" alt="STT" /> <img src="https://img.shields.io/badge/vLLM-2563EB?style=flat-square" alt="vLLM" /> <img src="https://img.shields.io/badge/pgvector-2563EB?style=flat-square" alt="pgvector" /> <img src="https://img.shields.io/badge/BGE--M3-2563EB?style=flat-square" alt="BGE-M3" /> <img src="https://img.shields.io/badge/Whisper-2563EB?style=flat-square" alt="Whisper" />
 
 ## Projects
 
@@ -93,14 +95,12 @@
   </tr>
 </table>
 
-## Skills
+## Statistics
 
-| Category | Stack |
-| --- | --- |
-| **AI** | <img src="https://img.shields.io/badge/LLM-6E56CF?style=flat-square" alt="LLM" /> <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/VLM-6E56CF?style=flat-square" alt="VLM" /> <img src="https://img.shields.io/badge/STT-6E56CF?style=flat-square" alt="STT" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" /> |
-| **Backend** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> |
-| **Data** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Redis_Streams-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis Streams" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> |
-| **Tools** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" /> |
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Jirunu&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=false&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api?username=Jirunu&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=false&theme=default" alt="GitHub Stats" height="165" /></picture>
+<a href="https://solved.ac/profile/suhoo1018"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=suhoo1018" alt="Baekjoon Tier" height="165" /></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirunu&layout=compact&langs_count=6&exclude_repo=playball,jiphyeonjeon,ssabangpalbang&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirunu&layout=compact&langs_count=6&exclude_repo=playball,jiphyeonjeon,ssabangpalbang&theme=default" alt="Most Used Languages" height="165" /></picture>
 
 ## Certificates
 
