@@ -97,10 +97,12 @@
 
 ## Statistics
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Jirunu&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=false&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api?username=Jirunu&show_icons=true&include_all_commits=true&hide_rank=true&hide=stars,issues&hide_border=false&theme=default" alt="GitHub Stats" height="165" /></picture>
-<a href="https://solved.ac/profile/suhoo1018"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=suhoo1018" alt="Baekjoon Tier" height="165" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Jirunu&hide_border=false&mode=weekly&card_width=495&theme=github-dark-blue" /><img src="https://streak-stats.demolab.com?user=Jirunu&hide_border=false&mode=weekly&card_width=495&theme=default" alt="GitHub Contributions" height="165" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirunu&layout=compact&langs_count=6&exclude_repo=playball,jiphyeonjeon,ssabangpalbang&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirunu&layout=compact&langs_count=6&exclude_repo=playball,jiphyeonjeon,ssabangpalbang&theme=default" alt="Most Used Languages" height="165" /></picture>
+## Most Used Languages · Baekjoon Tier
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirunu&layout=compact&langs_count=6&exclude_repo=playball,jiphyeonjeon,culture_route,yu-san&theme=github_dark" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirunu&layout=compact&langs_count=6&exclude_repo=playball,jiphyeonjeon,culture_route,yu-san&theme=default&hide_title=false" alt="Most Used Languages" height="165" /></picture>
+<a href="https://solved.ac/profile/suhoo1018"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=suhoo1018" alt="Baekjoon Tier" height="165" /></a>
 
 ## Certificates
 
