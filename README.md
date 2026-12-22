@@ -1,18 +1,15 @@
-# 박진우
+# 박진우 | AI Developer
 
-RAG 챗봇, 음성 인식, 이미지 분석처럼 서비스 안에서 돌아가는 AI 기능을 만듭니다.
+부동산 임장 앱 **싸방팔방**에서 AI 파트를 맡고 있습니다. 현장에서 찍은 사진과 녹음을 받아 얼굴과 번호판을 가리고, 체크리스트와 리포트로 정리하는 기능을 만듭니다. 6명이 한 팀으로 정식 출시를 준비하고 있습니다.
 
-- **지금** 부동산 임장 앱 싸방팔방에서 AI 파트를 혼자 맡고 있습니다. 창업팀으로 정식 출시를 준비 중입니다.
-- **그전** SSAFY에서 1년간 AI 강의 노트, KBO 예측 플랫폼, 문화유산 여행 서비스를 만들었습니다.
-- **관심** 스스로 판단하고 움직이는 AI 에이전트, 반복 업무를 줄이는 AX
-- **전공** 경영정보학. 기획과 PM도 함께 맡아 왔습니다.
+경영정보학을 전공했고, SSAFY에서는 AI 개발과 함께 기획·PM도 맡았습니다. 모델은 직접 비교해 보고 고릅니다. 집현전을 만들 때는 음성 인식 모델 6종을 같은 강의 녹음으로 시험했습니다.
 
 <p>
-  <a href="https://parkjinwoo-portfolio.vercel.app"><img src="https://img.shields.io/badge/포트폴리오-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="포트폴리오" /></a>
-  <a href="mailto:suhoo1018@naver.com"><img src="https://img.shields.io/badge/이메일-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="이메일" /></a>
+  <a href="https://parkjinwoo-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:suhoo1018@naver.com"><img src="https://img.shields.io/badge/Email-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email" /></a>
 </p>
 
-## 주요 프로젝트
+## Projects
 
 <table>
   <tr>
@@ -96,24 +93,31 @@ RAG 챗봇, 음성 인식, 이미지 분석처럼 서비스 안에서 돌아가�
   </tr>
 </table>
 
-## 기술
+## Skills
 
-| 분야 | 사용 기술 |
+| Category | Stack |
 | --- | --- |
 | **AI** | <img src="https://img.shields.io/badge/LLM-6E56CF?style=flat-square" alt="LLM" /> <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/VLM-6E56CF?style=flat-square" alt="VLM" /> <img src="https://img.shields.io/badge/STT-6E56CF?style=flat-square" alt="STT" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" /> |
-| **서버** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> |
-| **데이터** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Redis_Streams-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis Streams" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> |
-| **협업** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" /> |
+| **Backend** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> |
+| **Data** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Redis_Streams-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis Streams" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> |
+| **Tools** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" /> |
 
-## 수상과 자격
+## Certificates
 
-| 시기 | 내용 |
-| --- | --- |
-| 2026.12 | 모두의 창업 2라운드 통과 (싸방팔방) |
-| 2026.12 | 정보처리기사 |
-| 2026.08 | SSAFY 15기 공통 웹기술 프로젝트 우수상 (집현전) |
-| 2026.06 | SSAFY 15기 1학기 관통 프로젝트 최우수상 (Kulture-Route) |
-| 2025 | 투자자산운용사 · SQLD · ADsP |
+| Date | Certificate | Issuer |
+| --- | --- | --- |
+| 2026.12 | 정보처리기사 | 한국산업인력공단 |
+| 2025.10 | 투자자산운용사 | 금융투자협회 |
+| 2025.06 | SQLD | 한국데이터산업진흥원 |
+| 2025.03 | ADsP | 한국데이터산업진흥원 |
+
+## Awards
+
+| Date | Award | Project |
+| --- | --- | --- |
+| 2026.12 | 모두의 창업 2라운드 통과 | 싸방팔방 |
+| 2026.08 | SSAFY 15기 공통 웹기술 프로젝트 우수상 | 집현전 |
+| 2026.06 | SSAFY 15기 1학기 관통 프로젝트 최우수상 | Kulture-Route |
 
 <br />
 
