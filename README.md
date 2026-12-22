@@ -1,10 +1,11 @@
-# 안녕하세요, AI 개발자 박진우입니다
+# 박진우
 
-**현장의 불편을 찾아 문제로 정의하고, LLM·RAG·음성·이미지 AI로 해결하는 서비스를 만듭니다.**
+RAG 챗봇, 음성 인식, 이미지 분석처럼 서비스 안에서 돌아가는 AI 기능을 만듭니다.
 
-경영정보학을 전공하고, 보험사 현장실습과 대학 입학처 근무에서 반복 업무의 불편을 직접 겪었습니다.
-입학처에서는 고교 문서 정리를 자동화해 건당 3시간 걸리던 일을 20분으로 줄였습니다.
-삼성 청년 SW·AI 아카데미(SSAFY) 15기에서는 팀 프로젝트의 AI 파트와 기획을 맡아 왔습니다.
+- **지금** 부동산 임장 앱 싸방팔방에서 AI 파트를 혼자 맡고 있습니다. 창업팀으로 정식 출시를 준비 중입니다.
+- **그전** SSAFY에서 1년간 AI 강의 노트, KBO 예측 플랫폼, 문화유산 여행 서비스를 만들었습니다.
+- **관심** 스스로 판단하고 움직이는 AI 에이전트, 반복 업무를 줄이는 AX
+- **전공** 경영정보학. 기획과 PM도 함께 맡아 왔습니다.
 
 <p>
   <a href="https://parkjinwoo-portfolio.vercel.app"><img src="https://img.shields.io/badge/포트폴리오-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="포트폴리오" /></a>
@@ -33,7 +34,7 @@
         <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" />
         <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
       </p>
-      <p><a href="https://parkjinwoo-portfolio.vercel.app/projects/ssabang">자세히 보기</a> · <a href="https://github.com/Jirunu/ssabangpalbang">코드</a></p>
+      <p><a href="https://parkjinwoo-portfolio.vercel.app/projects/ssabang">자세히 보기</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://parkjinwoo-portfolio.vercel.app/projects/jiphyeonjeon"><img src="./assets/jiphyeonjeon.jpg" alt="집현전 화면" width="100%" /></a>
