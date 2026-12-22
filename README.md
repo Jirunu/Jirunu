@@ -1,99 +1,124 @@
-<div align="center">
+# 안녕하세요, AI 개발자 박진우입니다
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,100:0ea5e9&height=190&section=header&text=Jirunu&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%201%EC%9D%BC%201CS%20%C2%B7%201%EC%9D%BC%201%EC%86%94&descAlignY=60&descSize=17" width="100%" alt="Jirunu" />
+**현장의 불편을 찾아 문제로 정의하고, LLM·RAG·음성·이미지 AI로 해결하는 서비스를 만듭니다.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=20&pause=1400&color=16A34A&center=true&vCenter=true&width=560&lines=%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC+%EB%AA%A8%EC%95%84+%EC%93%B8+%EB%A7%8C%ED%95%9C+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4;%EB%A7%A4%EC%9D%BC+CS+%ED%95%98%EB%82%98%2C+%EB%B0%B1%EC%A4%80+%ED%95%98%EB%82%98%2C+%EC%BB%A4%EB%B0%8B+%ED%95%98%EB%82%98;Python+%C2%B7+Django+%C2%B7+LLM" alt="소개 문구" />
+경영정보학을 전공하고, 보험사 현장실습과 대학 입학처 근무에서 반복 업무의 불편을 직접 겪었습니다.
+입학처에서는 고교 문서 정리를 자동화해 건당 3시간 걸리던 일을 20분으로 줄였습니다.
+삼성 청년 SW·AI 아카데미(SSAFY) 15기에서는 팀 프로젝트의 AI 파트와 기획을 맡아 왔습니다.
 
-</div>
+<p>
+  <a href="https://parkjinwoo-portfolio.vercel.app"><img src="https://img.shields.io/badge/포트폴리오-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="포트폴리오" /></a>
+  <a href="mailto:suhoo1018@naver.com"><img src="https://img.shields.io/badge/이메일-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="이메일" /></a>
+</p>
 
-## 👋 About
-
-- 🛠 **백엔드**를 중심으로, 공공데이터와 LLM을 엮어 실제로 쓸 만한 서비스를 만듭니다.
-- 🌱 지금은 매일 기술 뉴스에서 CS 개념을 뽑아 공부하고 백준 문제로 연결하는 **[TodayToDo](https://github.com/Jirunu/TodayToDo)** 를 운영하고 있습니다.
-- 🧭 팀 프로젝트 **[KultureRoute](https://github.com/Jirunu/kulture_route)** 에서 팀장으로 백엔드와 AI 프롬프팅을 맡았습니다.
-
-## 📚 Today
-
-<a href="https://jirunu.github.io/TodayToDo/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jirunu/TodayToDo/main/assets/today-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Jirunu/TodayToDo/main/assets/today.svg" alt="오늘 공부하는 CS 개념과 백준 문제" width="495" />
-  </picture>
-</a>
-
-<sub>매일 아침 TodayToDo가 고른 오늘의 CS 개념과 백준 문제입니다. 카드를 누르면 공부 페이지로 이동합니다.</sub>
-
-## 📌 Projects
+## 주요 프로젝트
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌱 <a href="https://jirunu.github.io/TodayToDo/">TodayToDo</a></h3>
-      <p>매일 GeekNews·Hacker News에서 공부할 CS 개념을 뽑고, 개념과 이어지는 백준 문제를 추천하는 1일 1CS · 1일 1솔 기록장</p>
+      <a href="https://parkjinwoo-portfolio.vercel.app/projects/ssabang"><img src="./assets/ssabangpalbang.jpg" alt="싸방팔방 화면" width="100%" /></a>
+      <h3>싸방팔방</h3>
+      <p>부동산 현장 답사(임장)를 준비부터 기록, 리포트까지 돕는 모바일 AI 스터디 플랫폼</p>
+      <p><b>AI 파트 전담 · 6인 팀</b><br />🚀 모두의 창업 2라운드 통과</p>
+      <ul>
+        <li>사진 속 얼굴·번호판을 먼저 가린 뒤 분석하는 비식별화 파이프라인</li>
+        <li>VLM 체크리스트 추천, 건물 데이터 RAG 챗봇, STT 메모, AI 리포트</li>
+        <li>VLM을 BF16에서 FP8로 경량화해 생성 속도 <b>41 → 65 토큰/초</b>, 메모리 <b>17 → 10GB</b></li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square" alt="Claude API" />
-        <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" />
+        <img src="https://img.shields.io/badge/Qwen3_VL-615CED?style=flat-square" alt="Qwen3 VL" />
+        <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" />
+        <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
       </p>
-      <sub>뉴스 수집 → 개념·퀴즈 생성 → solved.ac 문제 추천 → 웹 페이지 자동 갱신</sub>
+      <p><a href="https://parkjinwoo-portfolio.vercel.app/projects/ssabang">자세히 보기</a> · <a href="https://github.com/Jirunu/ssabangpalbang">코드</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🗺️ <a href="https://github.com/Jirunu/kulture_route">KultureRoute</a></h3>
-      <p>서울·경기 문화유산 명소를 설문 기반 AI로 추천하고, 날씨와 실제 도로 경로로 하루 코스를 짜 주는 문화여행 플랫폼</p>
+      <a href="https://parkjinwoo-portfolio.vercel.app/projects/jiphyeonjeon"><img src="./assets/jiphyeonjeon.jpg" alt="집현전 화면" width="100%" /></a>
+      <h3>집현전</h3>
+      <p>실시간 강의 음성을 받아 적어 주제별 노트로 정리하고, 강의 내용에 답하는 AI 강의 노트</p>
+      <p><b>AI 파트 담당 · AI 2인</b><br />🏆 SSAFY 공통 프로젝트 우수상</p>
+      <ul>
+        <li>STT 모델 <b>6종</b>을 같은 강의 음성으로 비교해 선정</li>
+        <li>경계 후보에서만 LLM을 불러 90분 강의 호출을 <b>40~80회</b>로 제한</li>
+        <li>Redis Streams로 워커가 멈춰도 다시 처리되는 구조 설계</li>
+      </ul>
       <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/BGE_M3-FF9D00?style=flat-square&logo=huggingface&logoColor=white" alt="BGE M3" />
+        <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
+        <img src="https://img.shields.io/badge/Redis_Streams-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis Streams" />
+      </p>
+      <p><a href="https://parkjinwoo-portfolio.vercel.app/projects/jiphyeonjeon">자세히 보기</a> · <a href="https://github.com/Jirunu/jiphyeonjeon">코드</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://parkjinwoo-portfolio.vercel.app/projects/playball"><img src="./assets/playball.jpg" alt="Playball 화면" width="100%" /></a>
+      <h3>Playball</h3>
+      <p>KBO 경기를 무료로 예측하고, 보상 추첨을 블록체인으로 투명하게 운영하는 야구 팬 플랫폼</p>
+      <p><b>기획·PM · AI 개발 리드 · 6인 팀</b></p>
+      <ul>
+        <li><b>20년 치</b> 시즌 기록은 RAG로, 당일 경기는 프롬프트로 넣는 챗봇</li>
+        <li>승패 예측·추천 문장을 막는 <b>2단계 가드레일</b></li>
+        <li>AI 서버를 FastAPI 독립 서비스로 분리하고 응답을 <b>7초 이내</b>로 제한</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat-square" alt="RAG" />
+        <img src="https://img.shields.io/badge/Chainlink_VRF-375BD2?style=flat-square&logo=chainlink&logoColor=white" alt="Chainlink VRF" />
+      </p>
+      <p><a href="https://parkjinwoo-portfolio.vercel.app/projects/playball">자세히 보기</a> · <a href="https://github.com/Jirunu/playball">코드</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://parkjinwoo-portfolio.vercel.app/projects/kulture-route"><img src="./assets/kulture-route.jpg" alt="Kulture-Route 화면" width="100%" /></a>
+      <h3>Kulture-Route</h3>
+      <p>날씨와 위치, 취향에 맞는 문화유산 하루 코스를 짜 주는 AI 여행 서비스</p>
+      <p><b>팀장 · 기획 · 백엔드 · AI · 배포</b><br />🏆 SSAFY 1학기 관통 프로젝트 최우수상</p>
+      <ul>
+        <li>공공데이터, 날씨, 지도 API와 생성형 AI를 엮은 경로 추천</li>
+        <li>설문 기반 추천과 AI 해설사 프롬프트 설계</li>
+        <li>PythonAnywhere <b>실서버 배포</b>까지 담당</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-        <img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" />
         <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
         <img src="https://img.shields.io/badge/Kakao_Map-FFCD00?style=flat-square&logo=kakao&logoColor=black" alt="Kakao Map" />
       </p>
-      <sub>팀장 · 설문 기반 AI 추천, 동선 최적화, 칭호 시스템, API 설계</sub>
+      <p><a href="https://parkjinwoo-portfolio.vercel.app/projects/kulture-route">자세히 보기</a> · <a href="https://github.com/Jirunu/kulture_route">코드</a></p>
     </td>
   </tr>
 </table>
 
-## 🛠 Tech Stack
+## 기술
 
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-</p>
+| 분야 | 사용 기술 |
+| --- | --- |
+| **AI** | <img src="https://img.shields.io/badge/LLM-6E56CF?style=flat-square" alt="LLM" /> <img src="https://img.shields.io/badge/RAG-6E56CF?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/VLM-6E56CF?style=flat-square" alt="VLM" /> <img src="https://img.shields.io/badge/STT-6E56CF?style=flat-square" alt="STT" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square" alt="vLLM" /> |
+| **서버** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> |
+| **데이터** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Redis_Streams-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis Streams" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> |
+| **협업** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" /> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" /> |
 
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+## 수상과 자격
 
-**AI · DevOps**
-<p>
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge" alt="Claude API" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+| 시기 | 내용 |
+| --- | --- |
+| 2026.12 | 모두의 창업 2라운드 통과 (싸방팔방) |
+| 2026.12 | 정보처리기사 |
+| 2026.08 | SSAFY 15기 공통 웹기술 프로젝트 우수상 (집현전) |
+| 2026.06 | SSAFY 15기 1학기 관통 프로젝트 최우수상 (Kulture-Route) |
+| 2025 | 투자자산운용사 · SQLD · ADsP |
 
-## 🌱 Grass
+<br />
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jirunu/Jirunu/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jirunu/Jirunu/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/Jirunu/Jirunu/output/snake.svg" alt="잔디를 먹는 스네이크" width="100%" />
-</picture>
-
-<a href="https://jirunu.github.io/TodayToDo/"><img src="https://streak-stats.demolab.com?user=Jirunu&theme=transparent&hide_border=true&ring=16A34A&fire=16A34A&currStreakLabel=16A34A&date_format=Y.n.j&locale=ko" alt="GitHub 연속 커밋 기록" /></a>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jirunu&bg_color=00000000&color=16a34a&line=16a34a&point=0ea5e9&area=true&area_color=16a34a&hide_border=true&custom_title=%EC%B5%9C%EA%B7%BC%20%EC%BB%A4%EB%B0%8B%20%ED%99%9C%EB%8F%99" alt="최근 커밋 활동 그래프" width="100%" />
-
-<a href="https://jirunu.github.io/TodayToDo/"><img src="https://img.shields.io/badge/%EC%98%A4%EB%8A%98%EC%9D%98%20CS%20%EB%B3%B4%EB%9F%AC%20%EA%B0%80%EA%B8%B0-16a34a?style=for-the-badge&logo=githubpages&logoColor=white" alt="오늘의 CS 보러 가기" /></a>
-<a href="https://today-to-do-phi.vercel.app"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel에서 보기" /></a>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jirunu/Jirunu/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Jirunu/Jirunu/output/snake.svg" alt="GitHub 커밋 기록" width="100%" />
+  </picture>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:16a34a&height=110&section=footer" width="100%" alt="" />
